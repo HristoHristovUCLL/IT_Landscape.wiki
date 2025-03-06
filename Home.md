@@ -1,3 +1,4 @@
-Welcome to the IT_Landscape wiki!
+# **Welkom bij de Docker Wiki van Hristo Stoyanov Hristov**
 
-20/02 - GitHub Repository aangemaakt, Project gemaakt
+In deze wiki vind je uitleg over het software Docker
+![Docker Logo](https://www.stackhero.io/assets/src/images/servicesLogos/openGraphVersions/docker.png?d87f4381)
