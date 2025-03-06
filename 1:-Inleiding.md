@@ -2,6 +2,8 @@
 
 **Wat is Docker?**
 Het is een applicatie die gebruikt word voor andere applicaties te maken.
+***
+
 
 **Wie Gebruikt Het En Waarvoor?**
 Docker word door bedrijven gebruikt om hun software/websites te ontwikkelen.
