@@ -2,8 +2,11 @@
 
 **Wat is Docker?**
 
-**Wie Gebruikt Het en Waarvoor?**
+
+**Wie Gebruikt Het En Waarvoor?**
+
 
 **Historie**
+
 
 **Nu**
