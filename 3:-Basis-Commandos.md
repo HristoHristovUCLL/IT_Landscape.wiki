@@ -5,6 +5,9 @@ In Docker schrijf je eerst "Docker" dan gevolgd door het commando.
 
 ### Images
 _De commandos hier gaan over Docker images_
-* images: Deze commando geeft je een overzicht van images die op jouw computer zijn
-* build: Met dit commando kan je een image maken van een Dockerfile
-* rmi: Dit commando verwijdert een image
+* images
+_Deze commando geeft je een overzicht van images die op jouw computer zijn_
+* build
+_Met dit commando kan je een image maken van een Dockerfile_
+* rmi
+_Dit commando verwijdert een image_
