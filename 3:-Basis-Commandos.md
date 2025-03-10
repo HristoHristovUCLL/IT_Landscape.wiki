@@ -3,7 +3,7 @@
 Docker heeft veel verschillende commmandos, in deze pagine staan er de essentiele basis commandos en uitleg van wat ze doen.
 In Docker schrijf je eerst "Docker" dan gevolgd door het commando.
 
-## 3,1 Docker Images
+## 3.1 Docker Images
 _De commandos hier gaan over Docker images_
 ### images<br>
 _Deze commando geeft je een overzicht van images die op jouw computer zijn_
