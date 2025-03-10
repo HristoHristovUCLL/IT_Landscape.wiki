@@ -5,7 +5,7 @@ In Docker schrijf je eerst "Docker" dan gevolgd door het commando.
 
 ### Images
 _De commandos hier gaan over Docker images_
-* images
+* images`<br />`
 _Deze commando geeft je een overzicht van images die op jouw computer zijn_
 * build
 _Met dit commando kan je een image maken van een Dockerfile_
